@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cat Image Replacer</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="popup-shell">
+      <section class="hero">
+        <div class="logo-wrap" aria-hidden="true">
+          <img src="icons/icon128.svg" alt="Cat extension logo" class="logo" />
+        </div>
+        <div>
+          <h1>Cat Image Replacer</h1>
+          <p>Turn ordinary web images into playful cat photos in seconds.</p>
+        </div>
+      </section>
+
+      <section class="controls">
+        <button id="replaceBtn" class="primary-btn">Replace Images</button>
+        <button id="restoreBtn" class="secondary-btn">Restore Images</button>
+      </section>
+
+      <label class="toggle-row" for="autoToggle">
+        <span>Auto Replace</span>
+        <span class="switch">
+          <input type="checkbox" id="autoToggle" />
+          <span class="slider"></span>
+        </span>
+      </label>
+
+      <section class="status-card" aria-live="polite">
+        <p id="statusText">Ready to transform the current page.</p>
+      </section>
+
+      <footer class="footer">
+        <span>MV3 • Cat API • Fast & friendly</span>
+      </footer>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
